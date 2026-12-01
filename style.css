@@ -1,0 +1,138 @@
+
+
+/* Configurações gerais */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f8;
+  padding: 25px;
+  color: #222;
+}
+
+h1 {
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.subtitulo {
+  margin-bottom: 25px;
+  color: #666;
+}
+
+/* Área da planta */
+.planta {
+  position: relative;
+  width: 600px;
+  max-width: 100%;
+  margin-bottom: 25px;
+}
+
+.planta img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Áreas clicáveis */
+.comodo {
+  position: absolute;
+  border: 2px solid transparent;
+  display: block;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+/* Escritório */
+.escritorio {
+  left: 13.83%;
+  top: 15.33%;
+  width: 32.83%;
+  height: 31.23%;
+}
+
+/* Banheiro */
+.banheiro {
+  left: 46.67%;
+  top: 15.33%;
+  width: 24%;
+  height: 31.23%;
+}
+
+/* Copa */
+.copa {
+  left: 70.67%;
+  top: 15.33%;
+  width: 23.17%;
+  height: 31.23%;
+}
+
+/* Sala de reuniões */
+.reunioes {
+  left: 13.83%;
+  top: 46.55%;
+  width: 32.83%;
+  height: 26.82%;
+}
+
+/* Recepção */
+.recepcao {
+  left: 46.67%;
+  top: 46.55%;
+  width: 47.17%;
+  height: 26.82%;
+}
+
+/* Efeito ao passar o mouse */
+.comodo:hover {
+  background-color: rgba(0, 100, 255, 0.18);
+  border: 2px solid #1455e8;
+  cursor: pointer;
+}
+
+/* Destaque ao selecionar */
+.comodo:focus-visible {
+  outline: 3px solid #1455e8;
+  outline-offset: 2px;
+}
+
+/* Informações dos ambientes */
+.informacoes {
+  display: none;
+  max-width: 600px;
+  padding: 20px;
+  margin-bottom: 15px;
+  background-color: white;
+  border-left: 5px solid #1455e8;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Mostrar informações ao clicar */
+.informacoes:target {
+  display: block;
+}
+
+.informacoes h2 {
+  color: #1455e8;
+  margin-bottom: 12px;
+}
+
+.informacoes p {
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+/* Adaptação para telas menores */
+@media (max-width: 650px) {
+  body {
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 25px;
+  }
+}
